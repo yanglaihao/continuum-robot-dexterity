@@ -11,5 +11,5 @@
       "protocol": "http"
     }
   },
-  "postStartCommand": "nohup python3 -m http.server 8000 --bind 127.0.0.1 --directory continuum-robot-dexterity </dev/null >/tmp/dexterity-preview.log 2>&1 &"
+  "postStartCommand": "nohup python3 .devcontainer/preview.py </dev/null >/tmp/dexterity-preview.log 2>&1 &"
 }
