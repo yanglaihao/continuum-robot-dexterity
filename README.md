@@ -1,13 +1,9 @@
 # 连续体机器人灵巧性评估
 
-**[在线打开讲解网页（GitHub 私有预览）](https://codespaces.new/yanglaihao/continuum-robot-dexterity?quickstart=1)**
+**[打开讲解网页](https://yanglaihao.github.io/continuum-robot-dexterity/)**　·　**[直接下载完整 HTML](https://github.com/yanglaihao/continuum-robot-dexterity/releases/download/dexterity-study-v1/continuum-dexterity.html)**　·　[下载 Word 综述](https://yanglaihao.github.io/continuum-robot-dexterity/continuum-robot-dexterity/%E8%BF%9E%E7%BB%AD%E4%BD%93%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%81%B5%E5%B7%A7%E6%80%A7%E8%AF%84%E4%BC%B0_%E7%B3%BB%E7%BB%9F%E7%BB%BC%E8%BF%B0_%E5%BD%B1%E9%9F%B3%E7%89%88.docx)
 
-首次使用时，在 GitHub 页面创建 Codespace。进入后会启动网页服务；若浏览器未自动打开网页，可在 **Ports（端口）** 中点击 **8000 · 灵巧性讲解网页** 旁的地球图标。此方式使用你的 Codespaces 配额。
+[进入受载灵巧性专题](https://yanglaihao.github.io/continuum-robot-dexterity/#research)可阅读彭银冲的实验复算，切换张力预算与工具轴约束，比较同一工作点的行程。专题收录 21 讲、63 步的计算动画、16 项方法对照，以及 18 个含 Y2 旁白和可编辑公式的独立方法页。
 
-**[下载完整交互 HTML（含 Y2 视频与语音）](https://github.com/yanglaihao/continuum-robot-dexterity/raw/refs/heads/main/%E8%BF%9E%E7%BB%AD%E4%BD%93%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%81%B5%E5%B7%A7%E6%80%A7%E8%AF%84%E4%BC%B0_%E6%8C%87%E6%A0%87%E5%AF%B9%E7%85%A7%E4%B8%8E%E8%AE%A1%E7%AE%97%E8%AE%B2%E8%A7%A3.html?download=1)** · [查看 HTML 源文件](%E8%BF%9E%E7%BB%AD%E4%BD%93%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%81%B5%E5%B7%A7%E6%80%A7%E8%AF%84%E4%BC%B0_%E6%8C%87%E6%A0%87%E5%AF%B9%E7%85%A7%E4%B8%8E%E8%AE%A1%E7%AE%97%E8%AE%B2%E8%A7%A3.html)
+网页还保留 53 项指标与检验方法的影音讲解、指标并排对照、9 个基础计算实验和 114 项来源。下载单文件 HTML 后，双击即可离线使用上述计算与影音，Word 综述也已内嵌。专题底部另附论文链接、研究报告、逐条仿真数据与程序。
 
-下载后双击该文件即可离线使用 53 项指标的计算、比较和影音讲解。
-
-[进入综述与影音讲解目录](continuum-robot-dexterity/)
-
-目录内含 57 页 Word 综述、53 项指标的交互计算讲解，以及 Y2 中文配音的视频、音频与字幕。下载仓库 ZIP 并解压，打开 `continuum-robot-dexterity/index.html` 即可离线浏览、复算和播放。
+[完整仿真程序及结果](https://github.com/yanglaihao/continuum-robot-dexterity/releases/download/dexterity-study-v1/simulation-archive.zip)
