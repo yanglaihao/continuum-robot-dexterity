@@ -144,7 +144,7 @@ document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()
     const oldURL = currentURL;
     currentURL = src;
     frame.title = chapter.title;
-    frame.src = src + fragment;
+    frame.src = './research/web/' + chapter.path + fragment;
     save.href = src;
     save.download = chapter.path.split('/').pop();
     if (oldURL?.startsWith('blob:')) URL.revokeObjectURL(oldURL);
